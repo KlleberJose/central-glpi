@@ -1,0 +1,16 @@
+{
+  "name": "central-glpi",
+  "version": "3.5.0",
+  "private": true,
+  "description": "Central local de automação supervisionada de chamados GLPI",
+  "scripts": {
+    "start": "node app/central-glpi/central-glpi.cjs",
+    "mapear": "node app/GLPI-Mapeador/mapear-glpi.cjs",
+    "demo": "node examples/demo-distribuicao.cjs",
+    "test": "node app/Testar-Central.cjs",
+    "test:browser": "node app/Testar-Central.cjs --navegador",
+    "validate:browser": "node app/Validar-Navegador.cjs"
+  },
+  "engines": {"node": ">=20"},
+  "dependencies": {"playwright": "1.62.1"}
+}
